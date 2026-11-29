@@ -127,7 +127,7 @@ function renderTexts(now: Date): void {
     a2: advent[1]!,
     a3: advent[2]!,
     a4: advent[3]!,
-    newYearLink: `/odpocet-do-noveho-roku/?lang=${lang}`,
+    newYearLink: `/new-year-countdown/?lang=${lang}`,
   });
 }
 

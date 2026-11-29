@@ -47,6 +47,6 @@ number is never sent anywhere. The payer always sees the details in their bankin
 <p>Slovak banks use their own <strong>PAY by square</strong> format, and euro countries use the <strong>EPC QR code
 (SEPA)</strong>. Both are in the same generator under Payment.</p>
 
-<div class="guide-related"><h2>More guides</h2><ul><li><a href="/heic-na-jpg/">How to convert HEIC to JPG</a></li><li><a href="/pomodoro-technika/">The Pomodoro Technique</a></li><li><a href="/tabata-trenink/">Tabata workout</a></li></ul></div>
+<div class="guide-related"><h2>More guides</h2><ul><li><a href="/heic-to-jpg/">How to convert HEIC to JPG</a></li><li><a href="/pomodoro-technique/">The Pomodoro Technique</a></li><li><a href="/tabata-workout/">Tabata workout</a></li></ul></div>
 `,
 };

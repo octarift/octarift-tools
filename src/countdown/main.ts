@@ -788,7 +788,7 @@ function render(): void {
   els.intervalTotal.textContent = s.intervalTotal.replace('{time}', formatShort(intervalTotalMs(state.interval)));
   // Guide for the modes that have one (also brings search visitors and these users together).
   const guide =
-    state.mode === 'pomodoro' ? ['pomodoro-technika', s.guidePomodoro] : state.mode === 'interval' ? ['tabata-trenink', s.guideInterval] : null;
+    state.mode === 'pomodoro' ? ['pomodoro-technique', s.guidePomodoro] : state.mode === 'interval' ? ['tabata-workout', s.guideInterval] : null;
   els.guideLink.hidden = !guide;
   if (guide) {
     const a = els.guideLink.querySelector('a')!;

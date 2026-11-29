@@ -116,7 +116,7 @@ const SITE_URL = 'https://tools.octarift.com';
  */
 const LANGS = ['cs', 'de', 'en', 'es', 'fr', 'it', 'pl', 'sk'];
 /** Pages that exist in fewer languages (the QR Platba guide is Czech and English only). */
-const PAGE_LANGS: Record<string, string[]> = { '/jak-vytvorit-qr-platbu/': ['cs', 'en'] };
+const PAGE_LANGS: Record<string, string[]> = { '/czech-qr-payment/': ['cs', 'en'] };
 
 function sitemap(): Plugin {
   return {

@@ -49,7 +49,7 @@ obchody ale obvykle zavírají dřív.</p>
   <li><strong>Posledních deset sekund:</strong> odpočet běží po sekundách, takže se podle něj dá společně odpočítávat
     nahlas.</li>
   <li><strong>Pošlete ho přátelům:</strong> odkaz otevře stejný odpočet na jakémkoli zařízení.</li>
-  <li><strong>Ještě před tím:</strong> <a href="/odpocet-do-vanoc/?lang=cs">odpočet do Vánoc</a>.</li>
+  <li><strong>Ještě před tím:</strong> <a href="/christmas-countdown/?lang=cs">odpočet do Vánoc</a>.</li>
 </ul>
 `,
   dateFormat: { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' } as Intl.DateTimeFormatOptions,
@@ -97,7 +97,7 @@ device's clock, so it stays right even after you close and reopen the page.</p>
     themes and your own title; the Fireworks theme has rockets bursting over a city at night.</li>
   <li><strong>The last ten seconds:</strong> the countdown ticks every second, so everyone can count down out loud.</li>
   <li><strong>Send it to friends:</strong> the link opens the same countdown on any device.</li>
-  <li><strong>Before that:</strong> the <a href="/odpocet-do-vanoc/?lang=en">Christmas countdown</a>.</li>
+  <li><strong>Before that:</strong> the <a href="/christmas-countdown/?lang=en">Christmas countdown</a>.</li>
 </ul>
 `,
   dateFormat: { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' },
@@ -146,7 +146,7 @@ nach der Uhr Ihres Geräts, sodass er auch nach dem Schließen und erneuten Öff
     nächtlichen Stadt.</li>
   <li><strong>Die letzten zehn Sekunden:</strong> Der Countdown tickt jede Sekunde, sodass alle laut mitzählen können.</li>
   <li><strong>An Freunde senden:</strong> Der Link öffnet denselben Countdown auf jedem Gerät.</li>
-  <li><strong>Davor:</strong> der <a href="/odpocet-do-vanoc/?lang=de">Countdown bis Weihnachten</a>.</li>
+  <li><strong>Davor:</strong> der <a href="/christmas-countdown/?lang=de">Countdown bis Weihnachten</a>.</li>
 </ul>
 `,
   dateFormat: { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' },
@@ -194,7 +194,7 @@ reloj de tu dispositivo, así que es correcta aunque cierres la página y la vue
     con todos los temas y tu propio título; el tema Fuegos artificiales lanza cohetes sobre una ciudad de noche.</li>
   <li><strong>Los últimos diez segundos:</strong> la cuenta atrás avanza cada segundo, así que todos pueden contar en voz alta.</li>
   <li><strong>Envíala a tus amigos:</strong> el enlace abre la misma cuenta atrás en cualquier dispositivo.</li>
-  <li><strong>Antes:</strong> la <a href="/odpocet-do-vanoc/?lang=es">cuenta atrás para Navidad</a>.</li>
+  <li><strong>Antes:</strong> la <a href="/christmas-countdown/?lang=es">cuenta atrás para Navidad</a>.</li>
 </ul>
 `,
   dateFormat: { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' },
@@ -244,7 +244,7 @@ toujours l’horloge de votre appareil : il reste juste même si vous fermez pui
   <li><strong>Les dix dernières secondes :</strong> le compte à rebours avance chaque seconde, pour que tout le monde
     puisse compter à voix haute.</li>
   <li><strong>Envoyez-le à vos amis :</strong> le lien ouvre le même compte à rebours sur n’importe quel appareil.</li>
-  <li><strong>Avant cela :</strong> le <a href="/odpocet-do-vanoc/?lang=fr">compte à rebours de Noël</a>.</li>
+  <li><strong>Avant cela :</strong> le <a href="/christmas-countdown/?lang=fr">compte à rebours de Noël</a>.</li>
 </ul>
 `,
   dateFormat: { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' },
@@ -292,7 +292,7 @@ sempre l’orologio del tuo dispositivo, quindi resta giusto anche se chiudi e r
     lo apre con tutti i temi e un tuo titolo; il tema Fuochi d’artificio fa esplodere razzi sopra una città di notte.</li>
   <li><strong>Gli ultimi dieci secondi:</strong> il conto alla rovescia scorre ogni secondo, così tutti possono contare ad alta voce.</li>
   <li><strong>Mandalo agli amici:</strong> il link apre lo stesso conto alla rovescia su qualsiasi dispositivo.</li>
-  <li><strong>Prima ancora:</strong> il <a href="/odpocet-do-vanoc/?lang=it">conto alla rovescia per Natale</a>.</li>
+  <li><strong>Prima ancora:</strong> il <a href="/christmas-countdown/?lang=it">conto alla rovescia per Natale</a>.</li>
 </ul>
 `,
   dateFormat: { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' },
@@ -340,7 +340,7 @@ Twojego urządzenia, więc jest poprawne nawet po zamknięciu i ponownym otwarci
     je ze wszystkimi motywami i własnym tytułem; w motywie Fajerwerki nad nocnym miastem wybuchają rakiety.</li>
   <li><strong>Ostatnie dziesięć sekund:</strong> odliczanie zmienia się co sekundę, więc wszyscy mogą odliczać na głos.</li>
   <li><strong>Wyślij znajomym:</strong> link otwiera to samo odliczanie na każdym urządzeniu.</li>
-  <li><strong>Wcześniej:</strong> <a href="/odpocet-do-vanoc/?lang=pl">odliczanie do świąt</a>.</li>
+  <li><strong>Wcześniej:</strong> <a href="/christmas-countdown/?lang=pl">odliczanie do świąt</a>.</li>
 </ul>
 `,
   dateFormat: { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' },
@@ -388,7 +388,7 @@ takže sedí aj po zatvorení a opätovnom otvorení stránky.</p>
     so všetkými témami a vlastným nadpisom; v téme Ohňostroj vybuchujú nad nočným mestom rakety.</li>
   <li><strong>Posledných desať sekúnd:</strong> odpočet sa mení každú sekundu, takže môžu všetci odpočítavať nahlas.</li>
   <li><strong>Pošlite ho priateľom:</strong> odkaz otvorí rovnaký odpočet na akomkoľvek zariadení.</li>
-  <li><strong>Ešte predtým:</strong> <a href="/odpocet-do-vanoc/?lang=sk">odpočet do Vianoc</a>.</li>
+  <li><strong>Ešte predtým:</strong> <a href="/christmas-countdown/?lang=sk">odpočet do Vianoc</a>.</li>
 </ul>
 `,
   dateFormat: { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' },

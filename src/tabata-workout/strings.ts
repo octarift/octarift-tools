@@ -42,7 +42,7 @@ rest</strong>, or fewer rounds. Our timer also has quick picks for 30/30 and 45/
 <p>Tabata is very demanding on the heart and muscles. If you have health problems, are not used to exercise or are
 unsure, talk to a doctor first. Stop right away if you feel pain or dizziness.</p>
 
-<div class="guide-related"><h2>More guides</h2><ul><li><a href="/jak-vytvorit-qr-platbu/">How to create a QR payment code</a></li><li><a href="/heic-na-jpg/">How to convert HEIC to JPG</a></li><li><a href="/pomodoro-technika/">The Pomodoro Technique</a></li></ul></div>
+<div class="guide-related"><h2>More guides</h2><ul><li><a href="/czech-qr-payment/">How to create a QR payment code</a></li><li><a href="/heic-to-jpg/">How to convert HEIC to JPG</a></li><li><a href="/pomodoro-technique/">The Pomodoro Technique</a></li></ul></div>
 `,
 };
 
@@ -89,7 +89,7 @@ können alles selbst einstellen.</p>
 <p>Tabata belastet Herz und Muskeln sehr stark. Wenn Sie gesundheitliche Probleme haben, Sport nicht gewohnt sind oder
 unsicher sind, sprechen Sie vorher mit einem Arzt. Hören Sie sofort auf, wenn Sie Schmerzen oder Schwindel spüren.</p>
 
-<div class="guide-related"><h2>Weitere Anleitungen</h2><ul><li><a href="/heic-na-jpg/">HEIC in JPG umwandeln</a></li><li><a href="/pomodoro-technika/">Die Pomodoro-Technik</a></li></ul></div>
+<div class="guide-related"><h2>Weitere Anleitungen</h2><ul><li><a href="/heic-to-jpg/">HEIC in JPG umwandeln</a></li><li><a href="/pomodoro-technique/">Die Pomodoro-Technik</a></li></ul></div>
 `,
 };
 
@@ -135,7 +135,7 @@ configurarlo todo a tu gusto.</p>
 <p>Tabata exige mucho al corazón y a los músculos. Si tienes problemas de salud, no estás acostumbrado al ejercicio o
 tienes dudas, consulta antes a un médico. Para enseguida si notas dolor o mareo.</p>
 
-<div class="guide-related"><h2>Más guías</h2><ul><li><a href="/heic-na-jpg/">Cómo convertir HEIC a JPG</a></li><li><a href="/pomodoro-technika/">La técnica Pomodoro</a></li></ul></div>
+<div class="guide-related"><h2>Más guías</h2><ul><li><a href="/heic-to-jpg/">Cómo convertir HEIC a JPG</a></li><li><a href="/pomodoro-technique/">La técnica Pomodoro</a></li></ul></div>
 `,
 };
 
@@ -181,7 +181,7 @@ vous pouvez tout régler vous-même.</p>
 <p>Le Tabata sollicite beaucoup le cœur et les muscles. Si vous avez des problèmes de santé, n’avez pas l’habitude du
 sport ou avez un doute, consultez d’abord un médecin. Arrêtez immédiatement en cas de douleur ou de vertige.</p>
 
-<div class="guide-related"><h2>Autres guides</h2><ul><li><a href="/heic-na-jpg/">Convertir HEIC en JPG</a></li><li><a href="/pomodoro-technika/">La technique Pomodoro</a></li></ul></div>
+<div class="guide-related"><h2>Autres guides</h2><ul><li><a href="/heic-to-jpg/">Convertir HEIC en JPG</a></li><li><a href="/pomodoro-technique/">La technique Pomodoro</a></li></ul></div>
 `,
 };
 
@@ -228,7 +228,7 @@ come preferisci.</p>
 <p>Il Tabata mette molto sotto sforzo cuore e muscoli. Se hai problemi di salute, non sei abituato all’attività fisica o
 hai dubbi, consulta prima un medico. Fermati subito se senti dolore o capogiri.</p>
 
-<div class="guide-related"><h2>Altre guide</h2><ul><li><a href="/heic-na-jpg/">Come convertire HEIC in JPG</a></li><li><a href="/pomodoro-technika/">La tecnica del pomodoro</a></li></ul></div>
+<div class="guide-related"><h2>Altre guide</h2><ul><li><a href="/heic-to-jpg/">Come convertire HEIC in JPG</a></li><li><a href="/pomodoro-technique/">La tecnica del pomodoro</a></li></ul></div>
 `,
 };
 
@@ -274,7 +274,7 @@ ustawić sam.</p>
 <p>Tabata mocno obciąża serce i mięśnie. Jeśli masz problemy zdrowotne, nie jesteś przyzwyczajony do wysiłku lub masz
 wątpliwości, najpierw porozmawiaj z lekarzem. Przerwij od razu, gdy poczujesz ból lub zawroty głowy.</p>
 
-<div class="guide-related"><h2>Inne poradniki</h2><ul><li><a href="/heic-na-jpg/">Jak przekonwertować HEIC na JPG</a></li><li><a href="/pomodoro-technika/">Technika Pomodoro</a></li></ul></div>
+<div class="guide-related"><h2>Inne poradniki</h2><ul><li><a href="/heic-to-jpg/">Jak przekonwertować HEIC na JPG</a></li><li><a href="/pomodoro-technique/">Technika Pomodoro</a></li></ul></div>
 `,
 };
 
@@ -319,6 +319,6 @@ oddychu</strong>, alebo menším počtom kôl. Náš časovač má aj rýchlu vo
 <p>Tabata veľmi zaťažuje srdce aj svaly. Ak máte zdravotné problémy, nie ste zvyknutí cvičiť alebo si nie ste istí,
 poraďte sa najprv s lekárom. Ak pocítite bolesť alebo závrat, okamžite prestaňte.</p>
 
-<div class="guide-related"><h2>Ďalšie návody</h2><ul><li><a href="/heic-na-jpg/">Ako previesť HEIC na JPG</a></li><li><a href="/pomodoro-technika/">Technika Pomodoro</a></li></ul></div>
+<div class="guide-related"><h2>Ďalšie návody</h2><ul><li><a href="/heic-to-jpg/">Ako previesť HEIC na JPG</a></li><li><a href="/pomodoro-technique/">Technika Pomodoro</a></li></ul></div>
 `,
 };

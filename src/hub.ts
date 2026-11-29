@@ -14,10 +14,10 @@ const strings = tr({
     newYear: 'Odpočet do Nového roku',
     guides: 'Návody',
     guideList: [
-      ['jak-vytvorit-qr-platbu', 'Jak vytvořit QR Platbu'],
-      ['heic-na-jpg', 'Jak převést HEIC na JPG'],
-      ['pomodoro-technika', 'Pomodoro technika'],
-      ['tabata-trenink', 'Tabata trénink'],
+      ['czech-qr-payment', 'Jak vytvořit QR Platbu'],
+      ['heic-to-jpg', 'Jak převést HEIC na JPG'],
+      ['pomodoro-technique', 'Pomodoro technika'],
+      ['tabata-workout', 'Tabata trénink'],
     ],
   },
   en: {
@@ -29,10 +29,10 @@ const strings = tr({
     newYear: 'New Year countdown',
     guides: 'Guides',
     guideList: [
-      ['jak-vytvorit-qr-platbu', 'How to create a QR payment code'],
-      ['heic-na-jpg', 'How to convert HEIC to JPG'],
-      ['pomodoro-technika', 'The Pomodoro Technique'],
-      ['tabata-trenink', 'Tabata workout'],
+      ['czech-qr-payment', 'How to create a QR payment code'],
+      ['heic-to-jpg', 'How to convert HEIC to JPG'],
+      ['pomodoro-technique', 'The Pomodoro Technique'],
+      ['tabata-workout', 'Tabata workout'],
     ],
   },
   de: {
@@ -45,9 +45,9 @@ const strings = tr({
     guides: 'Anleitungen',
     // The QR Platba guide is about Czech bank payments: not offered to German visitors.
     guideList: [
-      ['heic-na-jpg', 'HEIC in JPG umwandeln'],
-      ['pomodoro-technika', 'Die Pomodoro-Technik'],
-      ['tabata-trenink', 'Tabata-Training'],
+      ['heic-to-jpg', 'HEIC in JPG umwandeln'],
+      ['pomodoro-technique', 'Die Pomodoro-Technik'],
+      ['tabata-workout', 'Tabata-Training'],
     ],
   },
   es: {
@@ -59,9 +59,9 @@ const strings = tr({
     newYear: 'Cuenta atrás para Año Nuevo',
     guides: 'Guías',
     guideList: [
-      ['heic-na-jpg', 'Cómo convertir HEIC a JPG'],
-      ['pomodoro-technika', 'La técnica Pomodoro'],
-      ['tabata-trenink', 'Entrenamiento Tabata'],
+      ['heic-to-jpg', 'Cómo convertir HEIC a JPG'],
+      ['pomodoro-technique', 'La técnica Pomodoro'],
+      ['tabata-workout', 'Entrenamiento Tabata'],
     ],
   },
   fr: {
@@ -73,9 +73,9 @@ const strings = tr({
     newYear: 'Compte à rebours du Nouvel An',
     guides: 'Guides',
     guideList: [
-      ['heic-na-jpg', 'Convertir HEIC en JPG'],
-      ['pomodoro-technika', 'La technique Pomodoro'],
-      ['tabata-trenink', 'Entraînement Tabata'],
+      ['heic-to-jpg', 'Convertir HEIC en JPG'],
+      ['pomodoro-technique', 'La technique Pomodoro'],
+      ['tabata-workout', 'Entraînement Tabata'],
     ],
   },
   it: {
@@ -87,9 +87,9 @@ const strings = tr({
     newYear: 'Conto alla rovescia per Capodanno',
     guides: 'Guide',
     guideList: [
-      ['heic-na-jpg', 'Come convertire HEIC in JPG'],
-      ['pomodoro-technika', 'La tecnica del pomodoro'],
-      ['tabata-trenink', 'Allenamento Tabata'],
+      ['heic-to-jpg', 'Come convertire HEIC in JPG'],
+      ['pomodoro-technique', 'La tecnica del pomodoro'],
+      ['tabata-workout', 'Allenamento Tabata'],
     ],
   },
   pl: {
@@ -101,9 +101,9 @@ const strings = tr({
     newYear: 'Odliczanie do Nowego Roku',
     guides: 'Poradniki',
     guideList: [
-      ['heic-na-jpg', 'Jak przekonwertować HEIC na JPG'],
-      ['pomodoro-technika', 'Technika Pomodoro'],
-      ['tabata-trenink', 'Trening Tabata'],
+      ['heic-to-jpg', 'Jak przekonwertować HEIC na JPG'],
+      ['pomodoro-technique', 'Technika Pomodoro'],
+      ['tabata-workout', 'Trening Tabata'],
     ],
   },
   sk: {
@@ -115,9 +115,9 @@ const strings = tr({
     newYear: 'Odpočet do Nového roka',
     guides: 'Návody',
     guideList: [
-      ['heic-na-jpg', 'Ako previesť HEIC na JPG'],
-      ['pomodoro-technika', 'Technika Pomodoro'],
-      ['tabata-trenink', 'Tabata tréning'],
+      ['heic-to-jpg', 'Ako previesť HEIC na JPG'],
+      ['pomodoro-technique', 'Technika Pomodoro'],
+      ['tabata-workout', 'Tabata tréning'],
     ],
   },
 });
@@ -144,8 +144,8 @@ const popular = document.querySelector<HTMLElement>('#popular');
 if (popular) {
   popular.innerHTML =
     `<h2 class="hub__subtitle">${strings.popular}</h2>` +
-    `<ul class="hub-links"><li><a href="/odpocet-do-vanoc/?lang=${lang}">🎄 ${strings.christmas}</a></li>` +
-    `<li><a href="/odpocet-do-noveho-roku/?lang=${lang}">🎆 ${strings.newYear}</a></li></ul>` +
+    `<ul class="hub-links"><li><a href="/christmas-countdown/?lang=${lang}">🎄 ${strings.christmas}</a></li>` +
+    `<li><a href="/new-year-countdown/?lang=${lang}">🎆 ${strings.newYear}</a></li></ul>` +
     // Guides: articles that bring visitors from search straight to the tools.
     `<h2 class="hub__subtitle hub__subtitle--next">${strings.guides}</h2>` +
     `<ul class="hub-links">${strings.guideList

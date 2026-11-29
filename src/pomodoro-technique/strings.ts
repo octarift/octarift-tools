@@ -42,7 +42,7 @@ and you can set any times you like.</p>
   <li>If someone interrupts you, note it down, deal with it in the break and get back to work.</li>
 </ul>
 
-<div class="guide-related"><h2>More guides</h2><ul><li><a href="/jak-vytvorit-qr-platbu/">How to create a QR payment code</a></li><li><a href="/heic-na-jpg/">How to convert HEIC to JPG</a></li><li><a href="/tabata-trenink/">Tabata workout</a></li></ul></div>
+<div class="guide-related"><h2>More guides</h2><ul><li><a href="/czech-qr-payment/">How to create a QR payment code</a></li><li><a href="/heic-to-jpg/">How to convert HEIC to JPG</a></li><li><a href="/tabata-workout/">Tabata workout</a></li></ul></div>
 `,
 };
 
@@ -88,7 +88,7 @@ Schnellauswahl 25/5, 50/10 und 90/20, und Sie können beliebige Zeiten einstelle
   <li>Wenn Sie jemand unterbricht, notieren Sie es, erledigen Sie es in der Pause und machen Sie dann weiter.</li>
 </ul>
 
-<div class="guide-related"><h2>Weitere Anleitungen</h2><ul><li><a href="/heic-na-jpg/">HEIC in JPG umwandeln</a></li><li><a href="/tabata-trenink/">Tabata-Training</a></li></ul></div>
+<div class="guide-related"><h2>Weitere Anleitungen</h2><ul><li><a href="/heic-to-jpg/">HEIC in JPG umwandeln</a></li><li><a href="/tabata-workout/">Tabata-Training</a></li></ul></div>
 `,
 };
 
@@ -133,7 +133,7 @@ selección rápida para 25/5, 50/10 y 90/20, y puedes poner los tiempos que quie
   <li>Si alguien te interrumpe, apúntalo, ocúpate de ello en el descanso y vuelve al trabajo.</li>
 </ul>
 
-<div class="guide-related"><h2>Más guías</h2><ul><li><a href="/heic-na-jpg/">Cómo convertir HEIC a JPG</a></li><li><a href="/tabata-trenink/">Entrenamiento Tabata</a></li></ul></div>
+<div class="guide-related"><h2>Más guías</h2><ul><li><a href="/heic-to-jpg/">Cómo convertir HEIC a JPG</a></li><li><a href="/tabata-workout/">Entrenamiento Tabata</a></li></ul></div>
 `,
 };
 
@@ -178,7 +178,7 @@ Notre minuteur propose les choix rapides 25/5, 50/10 et 90/20, et vous pouvez r�
   <li>Si quelqu’un vous interrompt, notez-le, occupez-vous-en pendant la pause, puis reprenez le travail.</li>
 </ul>
 
-<div class="guide-related"><h2>Autres guides</h2><ul><li><a href="/heic-na-jpg/">Convertir HEIC en JPG</a></li><li><a href="/tabata-trenink/">Entraînement Tabata</a></li></ul></div>
+<div class="guide-related"><h2>Autres guides</h2><ul><li><a href="/heic-to-jpg/">Convertir HEIC en JPG</a></li><li><a href="/tabata-workout/">Entraînement Tabata</a></li></ul></div>
 `,
 };
 
@@ -223,7 +223,7 @@ scelta rapida 25/5, 50/10 e 90/20, e puoi impostare i tempi che vuoi.</p>
   <li>Se qualcuno ti interrompe, annotalo, occupatene durante la pausa e torna al lavoro.</li>
 </ul>
 
-<div class="guide-related"><h2>Altre guide</h2><ul><li><a href="/heic-na-jpg/">Come convertire HEIC in JPG</a></li><li><a href="/tabata-trenink/">Allenamento Tabata</a></li></ul></div>
+<div class="guide-related"><h2>Altre guide</h2><ul><li><a href="/heic-to-jpg/">Come convertire HEIC in JPG</a></li><li><a href="/tabata-workout/">Allenamento Tabata</a></li></ul></div>
 `,
 };
 
@@ -268,7 +268,7 @@ ustawić dowolnie.</p>
   <li>Gdy ktoś Ci przerwie, zanotuj to, zajmij się tym w przerwie i wróć do pracy.</li>
 </ul>
 
-<div class="guide-related"><h2>Inne poradniki</h2><ul><li><a href="/heic-na-jpg/">Jak przekonwertować HEIC na JPG</a></li><li><a href="/tabata-trenink/">Trening Tabata</a></li></ul></div>
+<div class="guide-related"><h2>Inne poradniki</h2><ul><li><a href="/heic-to-jpg/">Jak przekonwertować HEIC na JPG</a></li><li><a href="/tabata-workout/">Trening Tabata</a></li></ul></div>
 `,
 };
 
@@ -313,6 +313,6 @@ minút, pre deti a kratšiu pozornosť kratšie. Náš časovač má rýchlu vo�
   <li>Keď vás niekto vyruší, poznačte si to, vybavte to cez prestávku a vráťte sa k práci.</li>
 </ul>
 
-<div class="guide-related"><h2>Ďalšie návody</h2><ul><li><a href="/heic-na-jpg/">Ako previesť HEIC na JPG</a></li><li><a href="/tabata-trenink/">Tabata tréning</a></li></ul></div>
+<div class="guide-related"><h2>Ďalšie návody</h2><ul><li><a href="/heic-to-jpg/">Ako previesť HEIC na JPG</a></li><li><a href="/tabata-workout/">Tabata tréning</a></li></ul></div>
 `,
 };

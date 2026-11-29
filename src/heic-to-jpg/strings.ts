@@ -40,7 +40,7 @@ because every device opens JPG.</p>
 <h3>Are my photos uploaded anywhere?</h3>
 <p>No. The whole conversion happens in your browser. Your photos never leave your computer or phone.</p>
 
-<div class="guide-related"><h2>More guides</h2><ul><li><a href="/jak-vytvorit-qr-platbu/">How to create a QR payment code</a></li><li><a href="/pomodoro-technika/">The Pomodoro Technique</a></li><li><a href="/tabata-trenink/">Tabata workout</a></li></ul></div>
+<div class="guide-related"><h2>More guides</h2><ul><li><a href="/czech-qr-payment/">How to create a QR payment code</a></li><li><a href="/pomodoro-technique/">The Pomodoro Technique</a></li><li><a href="/tabata-workout/">Tabata workout</a></li></ul></div>
 `,
 };
 
@@ -85,7 +85,7 @@ Die Umwandlung in JPG ist einfacher, denn JPG öffnet jedes Gerät.</p>
 <h3>Werden meine Fotos irgendwohin hochgeladen?</h3>
 <p>Nein. Die gesamte Umwandlung findet in Ihrem Browser statt. Ihre Fotos verlassen Ihren Computer oder Ihr Handy nie.</p>
 
-<div class="guide-related"><h2>Weitere Anleitungen</h2><ul><li><a href="/pomodoro-technika/">Die Pomodoro-Technik</a></li><li><a href="/tabata-trenink/">Tabata-Training</a></li></ul></div>
+<div class="guide-related"><h2>Weitere Anleitungen</h2><ul><li><a href="/pomodoro-technique/">Die Pomodoro-Technik</a></li><li><a href="/tabata-workout/">Tabata-Training</a></li></ul></div>
 `,
 };
 
@@ -128,7 +128,7 @@ sencillo, porque cualquier dispositivo abre JPG.</p>
 <h3>¿Se suben mis fotos a algún sitio?</h3>
 <p>No. Toda la conversión ocurre en tu navegador. Tus fotos nunca salen de tu ordenador o móvil.</p>
 
-<div class="guide-related"><h2>Más guías</h2><ul><li><a href="/pomodoro-technika/">La técnica Pomodoro</a></li><li><a href="/tabata-trenink/">Entrenamiento Tabata</a></li></ul></div>
+<div class="guide-related"><h2>Más guías</h2><ul><li><a href="/pomodoro-technique/">La técnica Pomodoro</a></li><li><a href="/tabata-workout/">Entrenamiento Tabata</a></li></ul></div>
 `,
 };
 
@@ -172,7 +172,7 @@ simple, car tous les appareils ouvrent le JPG.</p>
 <h3>Mes photos sont-elles envoyées quelque part ?</h3>
 <p>Non. Toute la conversion a lieu dans votre navigateur. Vos photos ne quittent jamais votre ordinateur ou votre téléphone.</p>
 
-<div class="guide-related"><h2>Autres guides</h2><ul><li><a href="/pomodoro-technika/">La technique Pomodoro</a></li><li><a href="/tabata-trenink/">Entraînement Tabata</a></li></ul></div>
+<div class="guide-related"><h2>Autres guides</h2><ul><li><a href="/pomodoro-technique/">La technique Pomodoro</a></li><li><a href="/tabata-workout/">Entraînement Tabata</a></li></ul></div>
 `,
 };
 
@@ -215,7 +215,7 @@ più semplice, perché qualsiasi dispositivo apre i JPG.</p>
 <h3>Le mie foto vengono caricate da qualche parte?</h3>
 <p>No. Tutta la conversione avviene nel browser. Le tue foto non lasciano mai il computer o il telefono.</p>
 
-<div class="guide-related"><h2>Altre guide</h2><ul><li><a href="/pomodoro-technika/">La tecnica del pomodoro</a></li><li><a href="/tabata-trenink/">Allenamento Tabata</a></li></ul></div>
+<div class="guide-related"><h2>Altre guide</h2><ul><li><a href="/pomodoro-technique/">La tecnica del pomodoro</a></li><li><a href="/tabata-workout/">Allenamento Tabata</a></li></ul></div>
 `,
 };
 
@@ -258,7 +258,7 @@ JPG jest prostsza, bo JPG otworzy każde urządzenie.</p>
 <h3>Czy moje zdjęcia są gdzieś wysyłane?</h3>
 <p>Nie. Cała konwersja odbywa się w przeglądarce. Twoje zdjęcia nigdy nie opuszczają komputera ani telefonu.</p>
 
-<div class="guide-related"><h2>Inne poradniki</h2><ul><li><a href="/pomodoro-technika/">Technika Pomodoro</a></li><li><a href="/tabata-trenink/">Trening Tabata</a></li></ul></div>
+<div class="guide-related"><h2>Inne poradniki</h2><ul><li><a href="/pomodoro-technique/">Technika Pomodoro</a></li><li><a href="/tabata-workout/">Trening Tabata</a></li></ul></div>
 `,
 };
 
@@ -301,6 +301,6 @@ jednoduchší, pretože JPG otvorí každé zariadenie.</p>
 <h3>Nahrávajú sa moje fotky niekam?</h3>
 <p>Nie. Celý prevod prebieha vo vašom prehliadači. Fotky nikdy neopustia váš počítač ani telefón.</p>
 
-<div class="guide-related"><h2>Ďalšie návody</h2><ul><li><a href="/pomodoro-technika/">Technika Pomodoro</a></li><li><a href="/tabata-trenink/">Tabata tréning</a></li></ul></div>
+<div class="guide-related"><h2>Ďalšie návody</h2><ul><li><a href="/pomodoro-technique/">Technika Pomodoro</a></li><li><a href="/tabata-workout/">Tabata tréning</a></li></ul></div>
 `,
 };

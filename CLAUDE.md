@@ -109,12 +109,12 @@ src/
     heic.ts                     HEIC detection; native decode first (Safari), else libheif from public/vendor
     zip.ts                      store-only ZIP writer for "download all"
     main.ts, strings.ts, image-compressor.css
-  odpocet-do-vanoc/             Christmas countdown landing page (SEO): Czech-first static HTML; a 24/25 Dec toggle
+  christmas-countdown/          Christmas countdown landing page (SEO): Czech-first static HTML; a 24/25 Dec toggle
                                 (`defaultDay` 24 in cs/de/pl/sk; in en/es/fr/it 24 for browsers with a Christmas-Eve-country
                                 language, else 25; remembered, ?day= in links); christmas.ts = dates/Advent (pure)
-  odpocet-do-noveho-roku/       New Year countdown landing page (SEO), same pattern as Christmas; newyear.ts (pure);
+  new-year-countdown/           New Year countdown landing page (SEO), same pattern as Christmas; newyear.ts (pure);
                                 Fireworks theme (id `newyear`); both holiday pages share shared/styles/holiday-page.css
-  jak-vytvorit-qr-platbu/, heic-na-jpg/, pomodoro-technika/, tabata-trenink/
+  czech-qr-payment/, heic-to-jpg/, pomodoro-technique/, tabata-workout/
                                 guides (SEO articles): Czech article in the HTML, other languages in strings.ts, via
                                 shared/guide-page.ts (the QR Platba guide is cs/en only: other visitors get English, it is
                                 in PAGE_LANGS in vite.config.ts, has only cs/en hreflang, and the hub, the other guides'
@@ -187,6 +187,9 @@ public/                         static files copied as-is (favicon, og images, v
 
 ## SEO
 
+- URLs (folder names) are English for every page, whatever language the content is in. The holiday pages and
+  guides used Czech slugs until November 2026: `public/<old-slug>/index.html` are redirect pages (meta refresh +
+  `location.replace`, keeping `?lang=`) from those old URLs. Keep them; never rename a published page without one.
 - New guides: same template as the existing ones (head with hreflang, `#guide` article, `.guide-cta` button to the
   tool with useful presets, "Další návody" list); add them to every guide's list and to the hub's `guideList`.
 - `sitemap.xml` is generated at build time from the page folders (vite.config.ts), with one URL per language
