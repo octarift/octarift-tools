@@ -9,7 +9,7 @@ import './styles/base.css';
 import './styles/text-page.css';
 import { site } from './config';
 import { lang, setMetaDescription, type Lang } from './i18n';
-import { mountSiteChrome } from './site-chrome';
+import { mountSiteChrome, setCanonical } from './site-chrome';
 
 export interface GuideTranslation {
   title: string;
@@ -29,6 +29,8 @@ export function mountGuide(translations: { en: GuideTranslation } & Partial<Reco
     setMetaDescription(t.description);
     // The article's own language (English when a translation is missing); the site chrome keeps the visitor's.
     article.lang = t === translations.en ? 'en' : lang;
+    // A page shown in English for lack of a translation is the English page, not a version of its own.
+    if (t === translations.en) setCanonical('en');
   }
   document.documentElement.lang = lang;
   // Links inside the article keep the visitor's language.

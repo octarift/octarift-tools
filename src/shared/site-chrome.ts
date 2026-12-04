@@ -1,6 +1,6 @@
 import { GAME_MENTIONS_ENABLED, gamePromo, site, tools } from './config';
 import { bindSchemeSwitch, schemeSwitchHtml } from './color-scheme';
-import { lang, LANGS, langUrl, tr } from './i18n';
+import { lang, LANGS, langUrl, tr, type Lang } from './i18n';
 import { enforceNumberLimits } from './number-limits';
 
 const LANG_LABELS = {
@@ -27,6 +27,21 @@ const REPORT_TRANSLATION_ERROR = {
 };
 
 /**
+ * Points search engines at this language version (`?lang=<l>`), so the plain URL and the language URLs are not
+ * reported as duplicates. Set at runtime because the language is chosen in the browser; crawlers that render
+ * scripts (Google) read it. Other parameters (share links, overlay) are left out on purpose.
+ */
+export function setCanonical(l: Lang): void {
+  let link = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+  if (!link) {
+    link = document.createElement('link');
+    link.rel = 'canonical';
+    document.head.append(link);
+  }
+  link.href = `https://tools.octarift.com${location.pathname}?lang=${l}`;
+}
+
+/**
  * Fills the shared header (with the language switch), footer, game promo and ad slots.
  * Pages provide empty <header data-site-header>, <footer data-site-footer>,
  * <aside data-promo="campaign"> and <aside data-ad-slot="name"> elements.
@@ -34,6 +49,7 @@ const REPORT_TRANSLATION_ERROR = {
 export function mountSiteChrome(currentSlug?: string): void {
   // Every page with number fields gets binding min/max limits.
   enforceNumberLimits();
+  setCanonical(lang);
   const header = document.querySelector<HTMLElement>('[data-site-header]');
   if (header) {
     // Keep the chosen language when moving between pages.

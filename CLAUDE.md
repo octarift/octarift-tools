@@ -190,6 +190,9 @@ public/                         static files copied as-is (favicon, og images, v
 - URLs (folder names) are English for every page, whatever language the content is in. The holiday pages and
   guides used Czech slugs until November 2026: `public/<old-slug>/index.html` are redirect pages (meta refresh +
   `location.replace`, keeping `?lang=`) from those old URLs. Keep them; never rename a published page without one.
+- Canonical: every page gets `<link rel="canonical">` to its own language version (`?lang=<l>`) from
+  `setCanonical()` in site-chrome.ts at runtime (a guide shown in English for lack of a translation points to
+  `?lang=en`). Without it Google reports the plain URL and `?lang=en` as duplicates. Don't add static canonicals.
 - New guides: same template as the existing ones (head with hreflang, `#guide` article, `.guide-cta` button to the
   tool with useful presets, "Další návody" list); add them to every guide's list and to the hub's `guideList`.
 - `sitemap.xml` is generated at build time from the page folders (vite.config.ts), with one URL per language
